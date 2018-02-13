@@ -1,0 +1,11 @@
+# Componente Struttura Metallica
+## Elemento di Incastro
+Per prima cosa sono partita dal foro, creando un Ngon a 8 lati. Poi ho utilizzato il modificatore EDIT POLY per creare una superficie piana.![](https://github.com/AlessTa/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(417).png)
+Ho selezionato i lati dell'ottagono, e con il comando SCALE, tenendo premuto SHIFT, ho creato questa figura.![](https://github.com/AlessTa/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(418).png) 
+Da quella figura ho selezionato la metà degli edges esterni e, tenendo premuto SHIFT, ho utilizzato il comando MOVE lungo l'asse zeta, e ho fatto la medesima cosa con gli altri 4 edges. Dopo di che ho selezionato il comando SCALE (non-uniform), ci ho cliccato col destro del mouse e ho azzerato il numero presente nelle y, per pareggiare i 4 edges. Da quel punto ho selezionato nuovamente gli edges di un lato prima e dell'altro poi e con il comando MOVE+SHIFT ho creato delle superfici laterali collegate all'oggetto. (Ho creato una copia e ho allungato la superficie per creare lo spessore). ![](https://github.com/AlessTa/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(420).png)
+Poi ho fatto la stessa cosa con gli edges superiori e inferiori, ma invece che continuare nella stessa direzione, ho scelto un altro asse che mi permettesse di creare le superfici in profondità. Poi le ho disposte una dentro l'altra.![](https://github.com/AlessTa/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(421).png)
+A quel punto, sempre col medesimo comando, ho collegato le due superfici e ho unito gli edges col comando WELD. Per il foro ho usato sempre MOVE+SHIFT per creare lo spessore.![](https://github.com/AlessTa/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(411).png)Poi l'ho collegato alle superfici laterali.![](https://github.com/AlessTa/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(416).png)
+![](https://github.com/AlessTa/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(422).png)
+## Corpo
+Da lì ho creato le superfici che compongono il corpo dell'oggetto, sempre con MOVE+SHIFT.![](https://github.com/AlessTa/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(424).png)
+Poi ho usato MIRROR per creare una copia specchiata, e le ho unite col comando WELD.![](https://github.com/AlessTa/labmod17_ex2/blob/master/img/tutorial/Screenshot%20(427).png)
